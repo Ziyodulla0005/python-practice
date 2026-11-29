@@ -5,6 +5,9 @@ class TaskList:
     def add(self, title):
         self.tasks.append({"title": title, "done": False})
 
+    def complete(self, index):
+        self.tasks[index]["done"] = True
+
 
 if __name__ == "__main__":
     todo = TaskList()
