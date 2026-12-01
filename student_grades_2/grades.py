@@ -36,5 +36,10 @@ def best_student(records):
     return max(records, key=lambda name: average(records[name]))
 
 
+def class_average(records):
+    all_scores = [score for scores in records.values() for score in scores]
+    return average(all_scores)
+
+
 if __name__ == "__main__":
     print(average([90, 85, 100]))
