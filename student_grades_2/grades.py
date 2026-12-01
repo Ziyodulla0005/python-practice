@@ -41,5 +41,13 @@ def class_average(records):
     return average(all_scores)
 
 
+def build_report(records):
+    lines = []
+    for name, scores in records.items():
+        mean = average(scores)
+        lines.append(f"{name}: {mean:.1f} ({letter_grade(mean)})")
+    return lines
+
+
 if __name__ == "__main__":
     print(average([90, 85, 100]))
