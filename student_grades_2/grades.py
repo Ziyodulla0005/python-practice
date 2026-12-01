@@ -28,5 +28,9 @@ def letter_grade(score):
     return "F"
 
 
+def best_student(records):
+    return max(records, key=lambda name: average(records[name]))
+
+
 if __name__ == "__main__":
     print(average([90, 85, 100]))
