@@ -49,6 +49,11 @@ def build_report(records):
     return lines
 
 
+def class_average(records):
+    all_scores = [score for scores in records.values() for score in scores]
+    return average(all_scores)
+
+
 if __name__ == "__main__":
     records = {
         "Ali": [90, 85, 100],
