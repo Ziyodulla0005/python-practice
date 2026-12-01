@@ -50,4 +50,12 @@ def build_report(records):
 
 
 if __name__ == "__main__":
-    print(average([90, 85, 100]))
+    records = {
+        "Ali": [90, 85, 100],
+        "Dilnoza": [72, 65, 80],
+        "Jasur": [55, 62, 48],
+    }
+    for line in build_report(records):
+        print(line)
+    print("Best student:", best_student(records))
+    print("Class average:", round(class_average(records), 1))
