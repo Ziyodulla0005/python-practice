@@ -29,6 +29,9 @@ class Account:
         self.withdraw(amount)
         other.deposit(amount)
 
+    def statement(self):
+        return [f"{kind}: {amount}" for kind, amount in self.history]
+
 
 if __name__ == "__main__":
     account = Account("Ali", 100)
