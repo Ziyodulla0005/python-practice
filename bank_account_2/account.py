@@ -32,4 +32,8 @@ class Account:
 
 if __name__ == "__main__":
     account = Account("Ali", 100)
-    print(account.owner, account.balance)
+    other = Account("Vali")
+    account.deposit(50)
+    account.transfer(other, 80)
+    print(account)
+    print(other)
