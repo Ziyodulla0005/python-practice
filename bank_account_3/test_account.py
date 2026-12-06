@@ -30,6 +30,10 @@ class AccountTests(unittest.TestCase):
         self.account.withdraw(5)
         self.assertEqual(self.account.history, [("deposit", 10), ("withdraw", 5)])
 
+    def test_statement(self):
+        self.account.deposit(10)
+        self.assertEqual(self.account.statement(), ["deposit: 10"])
+
 
 if __name__ == "__main__":
     unittest.main()
