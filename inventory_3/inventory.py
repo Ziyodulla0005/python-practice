@@ -3,6 +3,8 @@ class Inventory:
         self.items = {}
 
     def add_item(self, name, quantity=1):
+        if quantity <= 0:
+            raise ValueError("Quantity must be positive")
         self.items[name] = self.items.get(name, 0) + quantity
 
     def remove_item(self, name, quantity=1):
