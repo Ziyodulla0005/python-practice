@@ -21,5 +21,10 @@ def most_common_words(text, limit=3):
     return word_frequencies(text).most_common(limit)
 
 
+def longest_word(text):
+    words = re.findall(r"\w+", text)
+    return max(words, key=len) if words else ""
+
+
 if __name__ == "__main__":
     print(count_words("the quick brown fox"))
