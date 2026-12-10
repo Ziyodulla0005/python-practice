@@ -26,6 +26,12 @@ class TaskListTests(unittest.TestCase):
         self.todo.remove(0)
         self.assertEqual(len(self.todo), 0)
 
+    def test_summary(self):
+        self.todo.add("One")
+        self.todo.add("Two")
+        self.todo.complete(1)
+        self.assertEqual(self.todo.summary(), {"done": 1, "pending": 1})
+
 
 if __name__ == "__main__":
     unittest.main()
