@@ -1,8 +1,9 @@
+import re
 from collections import Counter
 
 
 def count_words(text):
-    return len(text.split())
+    return len(re.findall(r"\w+", text))
 
 
 def count_characters(text, include_spaces=True):
@@ -12,7 +13,7 @@ def count_characters(text, include_spaces=True):
 
 
 def word_frequencies(text):
-    words = text.lower().split()
+    words = re.findall(r"\w+", text.lower())
     return Counter(words)
 
 
