@@ -33,6 +33,10 @@ def build_report(records):
     return lines
 
 
+def ranking(records):
+    return sorted(records, key=lambda name: average(records[name]), reverse=True)
+
+
 if __name__ == "__main__":
     records = {
         "Ali": [90, 85, 100],
