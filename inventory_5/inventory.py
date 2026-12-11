@@ -27,4 +27,7 @@ class Inventory:
 if __name__ == "__main__":
     stock = Inventory()
     stock.add_item("apple", 10)
-    print(stock.items)
+    stock.add_item("pear", 3)
+    stock.remove_item("apple", 4)
+    print("Total items:", stock.total_items())
+    print("Low stock:", stock.low_stock())
