@@ -8,6 +8,9 @@ class TaskList:
     def complete(self, index):
         self.tasks[index]["done"] = True
 
+    def remove(self, index):
+        del self.tasks[index]
+
 
 if __name__ == "__main__":
     todo = TaskList()
