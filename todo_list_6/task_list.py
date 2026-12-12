@@ -21,4 +21,8 @@ class TaskList:
 if __name__ == "__main__":
     todo = TaskList()
     todo.add("Buy milk")
-    print(todo.tasks)
+    todo.add("Write report")
+    todo.add("Call the dentist")
+    todo.complete(0)
+    for task in todo.pending():
+        print("-", task["title"])
