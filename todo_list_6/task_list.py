@@ -36,3 +36,4 @@ if __name__ == "__main__":
     todo.complete(0)
     for task in todo.pending():
         print("-", task["title"])
+    print(todo.summary())
