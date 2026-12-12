@@ -20,6 +20,9 @@ class TaskList:
     def pending(self):
         return [task for task in self.tasks if not task["done"]]
 
+    def __len__(self):
+        return len(self.tasks)
+
 
 if __name__ == "__main__":
     todo = TaskList()
