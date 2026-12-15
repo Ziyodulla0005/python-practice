@@ -25,6 +25,9 @@ class Inventory:
     def total_items(self):
         return sum(self.items.values())
 
+    def quantity(self, name):
+        return self.items.get(name, 0)
+
 
 if __name__ == "__main__":
     stock = Inventory()
