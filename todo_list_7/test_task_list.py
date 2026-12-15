@@ -15,6 +15,17 @@ class TaskListTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             self.todo.add("   ")
 
+    def test_complete_and_pending(self):
+        self.todo.add("One")
+        self.todo.add("Two")
+        self.todo.complete(0)
+        self.assertEqual([task["title"] for task in self.todo.pending()], ["Two"])
+
+    def test_remove(self):
+        self.todo.add("One")
+        self.todo.remove(0)
+        self.assertEqual(len(self.todo), 0)
+
 
 if __name__ == "__main__":
     unittest.main()
