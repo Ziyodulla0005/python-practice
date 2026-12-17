@@ -20,6 +20,9 @@ class Inventory:
     def total_items(self):
         return sum(self.items.values())
 
+    def low_stock(self, threshold=5):
+        return sorted(name for name, qty in self.items.items() if qty <= threshold)
+
 
 if __name__ == "__main__":
     stock = Inventory()
