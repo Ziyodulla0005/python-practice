@@ -12,6 +12,9 @@ class Inventory:
         if self.items[name] == 0:
             del self.items[name]
 
+    def quantity(self, name):
+        return self.items.get(name, 0)
+
 
 if __name__ == "__main__":
     stock = Inventory()
