@@ -19,6 +19,17 @@ class AccountTests(unittest.TestCase):
         with self.assertRaises(InsufficientFundsError):
             self.account.withdraw(500)
 
+    def test_transfer(self):
+        other = Account("Vali")
+        self.account.transfer(other, 40)
+        self.assertEqual(self.account.balance, 60)
+        self.assertEqual(other.balance, 40)
+
+    def test_history(self):
+        self.account.deposit(10)
+        self.account.withdraw(5)
+        self.assertEqual(self.account.history, [("deposit", 10), ("withdraw", 5)])
+
 
 if __name__ == "__main__":
     unittest.main()
