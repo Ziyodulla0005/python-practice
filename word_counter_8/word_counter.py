@@ -27,4 +27,8 @@ def longest_word(text):
 
 
 if __name__ == "__main__":
-    print(count_words("the quick brown fox"))
+    sample = "The quick brown fox jumps over the lazy dog. The dog sleeps."
+    print("Words:", count_words(sample))
+    print("Characters:", count_characters(sample, include_spaces=False))
+    print("Top words:", most_common_words(sample))
+    print("Longest word:", longest_word(sample))
