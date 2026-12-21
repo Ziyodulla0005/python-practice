@@ -3,6 +3,9 @@ class TaskList:
         self.tasks = []
 
     def add(self, title):
+        title = title.strip()
+        if not title:
+            raise ValueError("Task title cannot be empty")
         self.tasks.append({"title": title, "done": False})
 
     def complete(self, index):
