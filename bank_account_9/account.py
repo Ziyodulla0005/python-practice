@@ -25,6 +25,10 @@ class Account:
     def __str__(self):
         return f"{self.owner}: {self.balance}"
 
+    def transfer(self, other, amount):
+        self.withdraw(amount)
+        other.deposit(amount)
+
 
 if __name__ == "__main__":
     account = Account("Ali", 100)
