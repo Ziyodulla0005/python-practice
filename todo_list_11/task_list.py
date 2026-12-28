@@ -11,6 +11,9 @@ class TaskList:
     def remove(self, index):
         del self.tasks[index]
 
+    def pending(self):
+        return [task for task in self.tasks if not task["done"]]
+
 
 if __name__ == "__main__":
     todo = TaskList()
