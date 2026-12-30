@@ -1,6 +1,6 @@
 import unittest
 
-from grades import average, letter_grade
+from grades import average, best_student, build_report, letter_grade
 
 
 class GradesTests(unittest.TestCase):
@@ -14,6 +14,14 @@ class GradesTests(unittest.TestCase):
         self.assertEqual(letter_grade(95), "A")
         self.assertEqual(letter_grade(61), "D")
         self.assertEqual(letter_grade(10), "F")
+
+    def test_best_student(self):
+        records = {"Ali": [90, 100], "Vali": [60, 70]}
+        self.assertEqual(best_student(records), "Ali")
+
+    def test_build_report(self):
+        report = build_report({"Ali": [90, 100]})
+        self.assertEqual(report, ["Ali: 95.0 (A)"])
 
 
 if __name__ == "__main__":
