@@ -45,5 +45,6 @@ if __name__ == "__main__":
     }
     for line in build_report(records):
         print(line)
+    print("Ranking:", ", ".join(ranking(records)))
     print("Best student:", best_student(records))
     print("Class average:", round(class_average(records), 1))
